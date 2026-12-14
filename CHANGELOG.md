@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 · Q3 2026 earnings season
+
+Adds event-level business comparison verdicts, season calls, reasoning groups split by the date of the first full reaction close and a retrospective replay of neutral forecasts. The data include reactions through the December 11 close. The Kit also reports ranking, sector and market comparisons, and uncertainty by trading day.
+
+
 ## 0.1.0 (November 16, 2026)
 
 First release.

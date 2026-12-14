@@ -1,0 +1,1170 @@
+{
+  "by_call": {
+    "agent": {
+      "balanced_accuracy": 0.5498,
+      "matrix": {
+        "down": {
+          "down": 80,
+          "up": 67
+        },
+        "missing": {
+          "down": 25,
+          "pending": 1,
+          "up": 22
+        },
+        "neutral": {
+          "down": 183,
+          "up": 210
+        },
+        "up": {
+          "down": 39,
+          "up": 50
+        }
+      }
+    },
+    "assessment": {
+      "balanced_accuracy": 0.5256,
+      "matrix": {
+        "down": {
+          "down": 168,
+          "up": 172
+        },
+        "missing": {
+          "down": 25,
+          "pending": 1,
+          "up": 22
+        },
+        "neutral": {
+          "down": 68,
+          "up": 69
+        },
+        "up": {
+          "down": 66,
+          "up": 86
+        }
+      }
+    },
+    "baseline": {
+      "balanced_accuracy": 0.523,
+      "matrix": {
+        "down": {
+          "down": 177,
+          "up": 177
+        },
+        "missing": {
+          "down": 17,
+          "pending": 1,
+          "up": 16
+        },
+        "neutral": {
+          "down": 49,
+          "up": 53
+        },
+        "up": {
+          "down": 84,
+          "up": 103
+        }
+      }
+    },
+    "baseline_native": {
+      "balanced_accuracy": 0.5368,
+      "matrix": {
+        "down": {
+          "down": 134,
+          "up": 137
+        },
+        "missing": {
+          "down": 17,
+          "pending": 1,
+          "up": 16
+        },
+        "neutral": {
+          "down": 127,
+          "up": 125
+        },
+        "up": {
+          "down": 49,
+          "up": 71
+        }
+      }
+    }
+  },
+  "by_date": {
+    "ci95_pct": {
+      "agent": [
+        48.7,
+        60.7
+      ],
+      "baseline": [
+        48.3,
+        55.0
+      ],
+      "gap": [
+        -3.6,
+        9.8
+      ]
+    },
+    "days": {
+      "2026-10-13": {
+        "agent_n": 4,
+        "agent_right": 2,
+        "baseline_n": 7,
+        "baseline_right": 3,
+        "events": 7
+      },
+      "2026-10-14": {
+        "agent_n": 3,
+        "agent_right": 3,
+        "baseline_n": 6,
+        "baseline_right": 2,
+        "events": 6
+      },
+      "2026-10-15": {
+        "agent_n": 2,
+        "agent_right": 0,
+        "baseline_n": 6,
+        "baseline_right": 3,
+        "events": 7
+      },
+      "2026-10-16": {
+        "agent_n": 1,
+        "agent_right": 1,
+        "baseline_n": 6,
+        "baseline_right": 2,
+        "events": 8
+      },
+      "2026-10-19": {
+        "events": 1
+      },
+      "2026-10-20": {
+        "agent_n": 11,
+        "agent_right": 8,
+        "baseline_n": 15,
+        "baseline_right": 11,
+        "events": 18
+      },
+      "2026-10-21": {
+        "agent_n": 10,
+        "agent_right": 7,
+        "baseline_n": 17,
+        "baseline_right": 10,
+        "events": 23
+      },
+      "2026-10-22": {
+        "agent_n": 15,
+        "agent_right": 9,
+        "baseline_n": 36,
+        "baseline_right": 15,
+        "events": 45
+      },
+      "2026-10-23": {
+        "agent_n": 7,
+        "agent_right": 2,
+        "baseline_n": 10,
+        "baseline_right": 6,
+        "events": 11
+      },
+      "2026-10-26": {
+        "baseline_n": 1,
+        "baseline_right": 1,
+        "events": 1
+      },
+      "2026-10-27": {
+        "agent_n": 14,
+        "agent_right": 9,
+        "baseline_n": 35,
+        "baseline_right": 20,
+        "events": 42
+      },
+      "2026-10-28": {
+        "agent_n": 18,
+        "agent_right": 11,
+        "baseline_n": 49,
+        "baseline_right": 28,
+        "events": 56
+      },
+      "2026-10-29": {
+        "agent_n": 32,
+        "agent_right": 18,
+        "baseline_n": 67,
+        "baseline_right": 33,
+        "events": 84
+      },
+      "2026-10-30": {
+        "agent_n": 17,
+        "agent_right": 8,
+        "baseline_n": 42,
+        "baseline_right": 23,
+        "events": 53
+      },
+      "2026-11-02": {
+        "agent_n": 4,
+        "agent_right": 4,
+        "baseline_n": 8,
+        "baseline_right": 3,
+        "events": 10
+      },
+      "2026-11-03": {
+        "agent_n": 16,
+        "agent_right": 8,
+        "baseline_n": 39,
+        "baseline_right": 22,
+        "events": 51
+      },
+      "2026-11-04": {
+        "agent_n": 15,
+        "agent_right": 7,
+        "baseline_n": 36,
+        "baseline_right": 15,
+        "events": 48
+      },
+      "2026-11-05": {
+        "agent_n": 28,
+        "agent_right": 16,
+        "baseline_n": 62,
+        "baseline_right": 33,
+        "events": 74
+      },
+      "2026-11-06": {
+        "agent_n": 9,
+        "agent_right": 1,
+        "baseline_n": 27,
+        "baseline_right": 15,
+        "events": 37
+      },
+      "2026-11-09": {
+        "agent_n": 3,
+        "agent_right": 1,
+        "baseline_n": 8,
+        "baseline_right": 2,
+        "events": 9
+      },
+      "2026-11-10": {
+        "agent_n": 4,
+        "agent_right": 2,
+        "baseline_n": 7,
+        "baseline_right": 3,
+        "events": 9
+      },
+      "2026-11-11": {
+        "baseline_n": 1,
+        "baseline_right": 0,
+        "events": 1
+      },
+      "2026-11-12": {
+        "events": 1
+      },
+      "2026-11-13": {
+        "agent_n": 1,
+        "agent_right": 1,
+        "baseline_n": 2,
+        "baseline_right": 0,
+        "events": 4
+      },
+      "2026-11-16": {
+        "baseline_n": 2,
+        "baseline_right": 0,
+        "events": 2
+      },
+      "2026-11-17": {
+        "baseline_n": 2,
+        "baseline_right": 2,
+        "events": 2
+      },
+      "2026-11-18": {
+        "agent_n": 3,
+        "agent_right": 0,
+        "baseline_n": 4,
+        "baseline_right": 2,
+        "events": 4
+      },
+      "2026-11-19": {
+        "agent_n": 3,
+        "agent_right": 2,
+        "baseline_n": 5,
+        "baseline_right": 2,
+        "events": 6
+      },
+      "2026-11-20": {
+        "agent_n": 2,
+        "agent_right": 1,
+        "baseline_n": 4,
+        "baseline_right": 3,
+        "events": 5
+      },
+      "2026-11-23": {
+        "events": 2
+      },
+      "2026-11-24": {
+        "agent_n": 5,
+        "agent_right": 2,
+        "baseline_n": 8,
+        "baseline_right": 3,
+        "events": 11
+      },
+      "2026-11-25": {
+        "agent_n": 1,
+        "agent_right": 1,
+        "baseline_n": 5,
+        "baseline_right": 3,
+        "events": 6
+      },
+      "2026-12-01": {
+        "baseline_n": 2,
+        "baseline_right": 2,
+        "events": 2
+      },
+      "2026-12-02": {
+        "agent_n": 3,
+        "agent_right": 2,
+        "baseline_n": 3,
+        "baseline_right": 1,
+        "events": 5
+      },
+      "2026-12-03": {
+        "agent_n": 1,
+        "agent_right": 1,
+        "baseline_n": 6,
+        "baseline_right": 4,
+        "events": 7
+      },
+      "2026-12-04": {
+        "agent_n": 2,
+        "agent_right": 2,
+        "baseline_n": 4,
+        "baseline_right": 1,
+        "events": 6
+      },
+      "2026-12-08": {
+        "agent_n": 1,
+        "agent_right": 1,
+        "baseline_n": 3,
+        "baseline_right": 2,
+        "events": 4
+      },
+      "2026-12-09": {
+        "baseline_n": 3,
+        "baseline_right": 2,
+        "events": 4
+      },
+      "2026-12-10": {
+        "agent_n": 1,
+        "agent_right": 0,
+        "baseline_n": 2,
+        "baseline_right": 2,
+        "events": 3
+      },
+      "2026-12-11": {
+        "baseline_n": 1,
+        "baseline_right": 1,
+        "events": 1
+      }
+    },
+    "omit_one_day_pct": {
+      "agent": [
+        54.2,
+        56.8
+      ],
+      "baseline": [
+        51.1,
+        52.5
+      ]
+    }
+  },
+  "call_review_replay": {
+    "after_interim": {
+      "eligible": 70,
+      "policies": {
+        "combined": {
+          "called": 25,
+          "graded": 25,
+          "right": 13
+        },
+        "official": {
+          "called": 22,
+          "graded": 22,
+          "right": 12
+        },
+        "withhold": {
+          "called": 19,
+          "graded": 19,
+          "right": 9
+        }
+      },
+      "withheld": {
+        "bull_no_positive_guidance": {
+          "calls": 3,
+          "misses_avoided": 0,
+          "operating_metric_checked": 3,
+          "operating_metric_supports_call": 3,
+          "wins_forgone": 3
+        }
+      }
+    },
+    "after_nov4": {
+      "eligible": 205,
+      "policies": {
+        "combined": {
+          "called": 66,
+          "graded": 66,
+          "right": 32
+        },
+        "official": {
+          "called": 67,
+          "graded": 67,
+          "right": 33
+        },
+        "withhold": {
+          "called": 50,
+          "graded": 50,
+          "right": 22
+        }
+      },
+      "withheld": {
+        "bear_in_line": {
+          "calls": 5,
+          "misses_avoided": 1,
+          "operating_metric_checked": 5,
+          "operating_metric_supports_call": 0,
+          "wins_forgone": 4
+        },
+        "bull_no_positive_guidance": {
+          "calls": 12,
+          "misses_avoided": 5,
+          "operating_metric_checked": 12,
+          "operating_metric_supports_call": 12,
+          "wins_forgone": 7
+        }
+      }
+    },
+    "season": {
+      "eligible": 677,
+      "policies": {
+        "combined": {
+          "called": 226,
+          "graded": 226,
+          "right": 134
+        },
+        "official": {
+          "called": 236,
+          "graded": 236,
+          "right": 130
+        },
+        "withhold": {
+          "called": 180,
+          "graded": 180,
+          "right": 104
+        }
+      },
+      "withheld": {
+        "bear_in_line": {
+          "calls": 22,
+          "misses_avoided": 12,
+          "operating_metric_checked": 22,
+          "operating_metric_supports_call": 4,
+          "wins_forgone": 10
+        },
+        "bull_no_positive_guidance": {
+          "calls": 34,
+          "misses_avoided": 18,
+          "operating_metric_checked": 34,
+          "operating_metric_supports_call": 34,
+          "wins_forgone": 16
+        }
+      }
+    }
+  },
+  "calls": {
+    "agent": {
+      "called": 236,
+      "graded": 236,
+      "missing": 48,
+      "neutral": 393,
+      "right": 130
+    },
+    "baseline": {
+      "called": 541,
+      "graded": 541,
+      "missing": 34,
+      "neutral": 102,
+      "right": 280
+    }
+  },
+  "compared_events": 197,
+  "diagnostics": {
+    "agent": {
+      "bands": [
+        {
+          "band": "<35",
+          "mean_pct": -1.41,
+          "median_pct": -2.63,
+          "n": 8,
+          "up": 3
+        },
+        {
+          "band": "35-45",
+          "mean_pct": -0.42,
+          "median_pct": -0.38,
+          "n": 139,
+          "up": 64
+        },
+        {
+          "band": "46-54",
+          "mean_pct": 0.32,
+          "median_pct": 0.48,
+          "n": 393,
+          "up": 210
+        },
+        {
+          "band": "55-65",
+          "mean_pct": -0.54,
+          "median_pct": 0.66,
+          "n": 88,
+          "up": 49
+        },
+        {
+          "band": ">65",
+          "mean_pct": 0.72,
+          "median_pct": 0.72,
+          "n": 1,
+          "up": 1
+        }
+      ],
+      "curve": [
+        {
+          "called_settled": 559,
+          "coverage_pct": 82.6,
+          "graded": 559,
+          "right": 291,
+          "width": 0
+        },
+        {
+          "called_settled": 507,
+          "coverage_pct": 74.9,
+          "graded": 507,
+          "right": 261,
+          "width": 2
+        },
+        {
+          "called_settled": 236,
+          "coverage_pct": 34.9,
+          "graded": 236,
+          "right": 130,
+          "width": 5
+        },
+        {
+          "called_settled": 137,
+          "coverage_pct": 20.2,
+          "graded": 137,
+          "right": 71,
+          "width": 7.5
+        },
+        {
+          "called_settled": 69,
+          "coverage_pct": 10.2,
+          "graded": 69,
+          "right": 38,
+          "width": 10
+        },
+        {
+          "called_settled": 12,
+          "coverage_pct": 1.8,
+          "graded": 12,
+          "right": 8,
+          "width": 15
+        },
+        {
+          "called_settled": 5,
+          "coverage_pct": 0.7,
+          "graded": 5,
+          "right": 4,
+          "width": 20
+        }
+      ],
+      "ranking": {
+        "ap_down": [
+          0.507,
+          0.48
+        ],
+        "ap_up": [
+          0.545,
+          0.52
+        ],
+        "auc": 0.528,
+        "graded": 629,
+        "n": 629,
+        "pearson": -0.009,
+        "spearman": 0.018
+      },
+      "reaction_size": {
+        "at_least_5_pct": {
+          "graded": 86,
+          "right": 44
+        },
+        "under_5_pct": {
+          "graded": 150,
+          "right": 86
+        }
+      }
+    },
+    "assessment": {
+      "bands": [
+        {
+          "band": "<35",
+          "mean_pct": -0.02,
+          "median_pct": -0.33,
+          "n": 123,
+          "up": 57
+        },
+        {
+          "band": "35-45",
+          "mean_pct": 0.1,
+          "median_pct": 0.28,
+          "n": 217,
+          "up": 115
+        },
+        {
+          "band": "46-54",
+          "mean_pct": -0.11,
+          "median_pct": 0.07,
+          "n": 137,
+          "up": 69
+        },
+        {
+          "band": "55-65",
+          "mean_pct": 0.38,
+          "median_pct": 0.58,
+          "n": 98,
+          "up": 54
+        },
+        {
+          "band": ">65",
+          "mean_pct": -0.58,
+          "median_pct": 0.75,
+          "n": 54,
+          "up": 32
+        }
+      ],
+      "curve": [
+        {
+          "called_settled": 592,
+          "coverage_pct": 87.4,
+          "graded": 592,
+          "right": 310,
+          "width": 0
+        },
+        {
+          "called_settled": 559,
+          "coverage_pct": 82.6,
+          "graded": 559,
+          "right": 291,
+          "width": 2
+        },
+        {
+          "called_settled": 492,
+          "coverage_pct": 72.7,
+          "graded": 492,
+          "right": 254,
+          "width": 5
+        },
+        {
+          "called_settled": 299,
+          "coverage_pct": 44.2,
+          "graded": 299,
+          "right": 157,
+          "width": 7.5
+        },
+        {
+          "called_settled": 263,
+          "coverage_pct": 38.8,
+          "graded": 263,
+          "right": 140,
+          "width": 10
+        },
+        {
+          "called_settled": 182,
+          "coverage_pct": 26.9,
+          "graded": 182,
+          "right": 101,
+          "width": 15
+        },
+        {
+          "called_settled": 107,
+          "coverage_pct": 15.8,
+          "graded": 107,
+          "right": 59,
+          "width": 20
+        }
+      ],
+      "ranking": {
+        "ap_down": [
+          0.506,
+          0.48
+        ],
+        "ap_up": [
+          0.547,
+          0.52
+        ],
+        "auc": 0.529,
+        "graded": 629,
+        "n": 629,
+        "pearson": -0.009,
+        "spearman": 0.018
+      }
+    },
+    "baseline": {
+      "bands": [
+        {
+          "band": "<35",
+          "mean_pct": 0.21,
+          "median_pct": 0.41,
+          "n": 201,
+          "up": 107
+        },
+        {
+          "band": "35-45",
+          "mean_pct": -0.58,
+          "median_pct": -0.3,
+          "n": 153,
+          "up": 70
+        },
+        {
+          "band": "46-54",
+          "mean_pct": -0.6,
+          "median_pct": 0.2,
+          "n": 102,
+          "up": 53
+        },
+        {
+          "band": "55-65",
+          "mean_pct": 0.02,
+          "median_pct": 0.62,
+          "n": 116,
+          "up": 64
+        },
+        {
+          "band": ">65",
+          "mean_pct": 1.19,
+          "median_pct": 1.07,
+          "n": 71,
+          "up": 39
+        }
+      ],
+      "curve": [
+        {
+          "called_settled": 602,
+          "coverage_pct": 88.9,
+          "graded": 602,
+          "right": 313,
+          "width": 0
+        },
+        {
+          "called_settled": 587,
+          "coverage_pct": 86.7,
+          "graded": 587,
+          "right": 305,
+          "width": 2
+        },
+        {
+          "called_settled": 541,
+          "coverage_pct": 79.9,
+          "graded": 541,
+          "right": 280,
+          "width": 5
+        },
+        {
+          "called_settled": 458,
+          "coverage_pct": 67.7,
+          "graded": 458,
+          "right": 233,
+          "width": 7.5
+        },
+        {
+          "called_settled": 412,
+          "coverage_pct": 60.9,
+          "graded": 412,
+          "right": 211,
+          "width": 10
+        },
+        {
+          "called_settled": 288,
+          "coverage_pct": 42.5,
+          "graded": 288,
+          "right": 145,
+          "width": 15
+        },
+        {
+          "called_settled": 169,
+          "coverage_pct": 25.0,
+          "graded": 169,
+          "right": 78,
+          "width": 20
+        }
+      ],
+      "ranking": {
+        "ap_down": [
+          0.484,
+          0.482
+        ],
+        "ap_up": [
+          0.532,
+          0.518
+        ],
+        "auc": 0.512,
+        "graded": 643,
+        "n": 643,
+        "pearson": 0.025,
+        "spearman": 0.038
+      },
+      "reaction_size": {
+        "at_least_5_pct": {
+          "graded": 201,
+          "right": 112
+        },
+        "under_5_pct": {
+          "graded": 340,
+          "right": 168
+        }
+      }
+    }
+  },
+  "earnings_season": "Q3 2026",
+  "eligible": 677,
+  "estimate_screen": {
+    "eps": {
+      "no_comparable_house_estimate": 207,
+      "no_forecast": 48,
+      "paired": 140,
+      "unmatched_consensus_or_setup": 63,
+      "unmatched_reported_result": 219
+    },
+    "revenue": {
+      "no_comparable_house_estimate": 347,
+      "no_forecast": 48,
+      "paired": 75,
+      "unmatched_consensus_or_setup": 90,
+      "unmatched_reported_result": 117
+    }
+  },
+  "estimates": {
+    "eps": {
+      "beat": 126,
+      "consensus": {
+        "agent": 93,
+        "reference": 18,
+        "tie": 29
+      },
+      "range_position": {
+        "above": 61,
+        "below": 5,
+        "inside": 11
+      }
+    },
+    "revenue": {
+      "beat": 68,
+      "consensus": {
+        "agent": 58,
+        "reference": 17
+      },
+      "range_position": {
+        "above": 37,
+        "below": 4,
+        "inside": 13
+      }
+    }
+  },
+  "groups": {
+    "adverse_comparison": {
+      "after_nov4": {
+        "graded": 23,
+        "right": 11
+      },
+      "through_nov4": {
+        "graded": 62,
+        "right": 38
+      }
+    },
+    "other": {
+      "after_nov4": {
+        "graded": 27,
+        "right": 17
+      },
+      "through_nov4": {
+        "graded": 69,
+        "right": 30
+      }
+    },
+    "positive_guidance": {
+      "after_nov4": {
+        "graded": 17,
+        "right": 5
+      },
+      "through_nov4": {
+        "graded": 38,
+        "right": 29
+      }
+    }
+  },
+  "initially_bullish_guidance_replay": {
+    "after_nov4": {
+      "down": 6,
+      "up": 10
+    },
+    "through_nov4": {
+      "down": 10,
+      "up": 20
+    }
+  },
+  "interim_followup": {
+    "after_interim": {
+      "adverse_comparison": {
+        "graded": 9,
+        "right": 3
+      },
+      "agent": {
+        "graded": 22,
+        "right": 12
+      },
+      "baseline": {
+        "graded": 54,
+        "right": 30
+      },
+      "baseline_on_agent_abstentions": {
+        "graded": 35,
+        "right": 20
+      },
+      "initial_call_moved_to_neutral": {
+        "graded": 21,
+        "right": 12
+      },
+      "positive_guidance": {
+        "graded": 7,
+        "right": 3
+      }
+    },
+    "through_interim": {
+      "adverse_comparison": {
+        "graded": 76,
+        "right": 46
+      },
+      "agent": {
+        "graded": 214,
+        "right": 118
+      },
+      "baseline": {
+        "graded": 487,
+        "right": 250
+      },
+      "baseline_on_agent_abstentions": {
+        "graded": 293,
+        "right": 142
+      },
+      "initial_call_moved_to_neutral": {
+        "graded": 235,
+        "right": 112
+      },
+      "positive_guidance": {
+        "graded": 48,
+        "right": 31
+      }
+    }
+  },
+  "management_guidance": {
+    "actions": {
+      "cut": {
+        "cut": 5,
+        "raise": 2
+      },
+      "hold": {
+        "cut": 126,
+        "hold": 619,
+        "raise": 345
+      },
+      "raise": {
+        "cut": 3,
+        "hold": 8,
+        "raise": 115
+      }
+    },
+    "by_reaction_date": {
+      "after_nov4": {
+        "cut": {
+          "raise": 1
+        },
+        "hold": {
+          "cut": 36,
+          "hold": 185,
+          "raise": 128
+        },
+        "raise": {
+          "cut": 1,
+          "hold": 2,
+          "raise": 37
+        }
+      },
+      "through_nov4": {
+        "cut": {
+          "cut": 5,
+          "raise": 1
+        },
+        "hold": {
+          "cut": 90,
+          "hold": 434,
+          "raise": 217
+        },
+        "raise": {
+          "cut": 2,
+          "hold": 6,
+          "raise": 78
+        }
+      }
+    },
+    "raise_releases": 69,
+    "releases": 220
+  },
+  "matched": {
+    "agent": 112,
+    "baseline": 113,
+    "graded": 199
+  },
+  "neutral": {
+    "adverse_only": {
+      "down": 23,
+      "up": 30
+    },
+    "both": {
+      "down": 12,
+      "up": 15
+    },
+    "neither": {
+      "down": 122,
+      "up": 121
+    },
+    "positive_only": {
+      "down": 26,
+      "up": 44
+    }
+  },
+  "neutral_periods": {
+    "adverse_only": {
+      "after_nov4": {
+        "down": 6,
+        "up": 11
+      },
+      "through_nov4": {
+        "down": 17,
+        "up": 19
+      }
+    },
+    "both": {
+      "after_nov4": {
+        "down": 4,
+        "up": 3
+      },
+      "through_nov4": {
+        "down": 8,
+        "up": 12
+      }
+    },
+    "neither": {
+      "after_nov4": {
+        "down": 36,
+        "up": 35
+      },
+      "through_nov4": {
+        "down": 86,
+        "up": 86
+      }
+    },
+    "positive_only": {
+      "after_nov4": {
+        "down": 11,
+        "up": 11
+      },
+      "through_nov4": {
+        "down": 15,
+        "up": 33
+      }
+    }
+  },
+  "outcomes": {
+    "down": 327,
+    "pending": 1,
+    "up": 349
+  },
+  "relative": {
+    "agent": {
+      "graded": 236,
+      "right": 121
+    },
+    "baseline": {
+      "graded": 541,
+      "right": 279
+    }
+  },
+  "scaled_reactions": {
+    "agent": {
+      "down": {
+        "down": 52,
+        "inside": 37,
+        "unavailable": 6,
+        "up": 52
+      },
+      "missing": {
+        "down": 12,
+        "inside": 17,
+        "unavailable": 7,
+        "up": 12
+      },
+      "neutral": {
+        "down": 128,
+        "inside": 109,
+        "unavailable": 14,
+        "up": 142
+      },
+      "up": {
+        "down": 26,
+        "inside": 35,
+        "up": 28
+      }
+    },
+    "baseline": {
+      "down": {
+        "down": 117,
+        "inside": 101,
+        "unavailable": 17,
+        "up": 119
+      },
+      "missing": {
+        "down": 10,
+        "inside": 8,
+        "unavailable": 6,
+        "up": 10
+      },
+      "neutral": {
+        "down": 34,
+        "inside": 37,
+        "unavailable": 2,
+        "up": 29
+      },
+      "up": {
+        "down": 57,
+        "inside": 52,
+        "unavailable": 2,
+        "up": 76
+      }
+    }
+  },
+  "sector": {
+    "agent": {
+      "graded": 235,
+      "right": 131
+    },
+    "baseline": {
+      "graded": 538,
+      "right": 279
+    }
+  },
+  "status": "frozen",
+  "through": "2026-12-11"
+}

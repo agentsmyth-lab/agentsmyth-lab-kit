@@ -19,6 +19,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
+      - name: Load the archived interim test fixture
+        if: ${{ hashFiles('data/earnings-interim-2026-11-13/events.jsonl') == '' }}
+        uses: actions/checkout@v4
+        with:
+          repository: agentsmyth-lab/agentsmyth-lab-kit
+          ref: 503b9e0da3d93b26f81b87bed9f71d46a05903b1 # v0.1.0
+          sparse-checkout: data/earnings-interim-2026-11-13
+          path: .interim-test
+          persist-credentials: false
+      - name: Stage interim fixture for the checks
+        if: ${{ hashFiles('.interim-test/data/earnings-interim-2026-11-13/events.jsonl') != '' }}
+        run: cp -R .interim-test/data/earnings-interim-2026-11-13 data/
       - name: Tests
         run: python -m unittest discover -s tests -t . -v
       - name: Example matches its saved output
@@ -35,5 +47,7 @@ jobs:
           test "$code" -eq 1
       - name: Season dataset reproduces its published figures
         run: python -m labkit season data/earnings-interim-2026-11-13 --check
+      - name: Season finale tables reproduce
+        run: python -m labkit season data/earnings-season-2026-q3 --check
       - name: Engineering examples reproduce pass, fail and unproven verdicts
         run: python -m labkit engineering examples/engineering-1 --check

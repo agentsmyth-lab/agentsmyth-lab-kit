@@ -8,11 +8,15 @@ It runs on a laptop with Python 3.10 or later and nothing else: no packages to i
 python -m labkit run examples/earnings
 ```
 
-It also carries the records behind the Lab's [interim earnings scorecard](https://lab.agentsmyth.com/notes/lab-2-first-earnings-scorecard), and recomputes its results:
+**Kit 0.2** covers the **Q3 2026 earnings season**, from JPMorgan’s October 13 report through Costco’s December 10 report and the December 11 reaction close. Reproduce the directional scorecard, the business-estimate comparisons, and the replay of neutral calls with the following command.
 
 ```
-python -m labkit season data/earnings-interim-2026-11-13 --check
+python -m labkit season data/earnings-season-2026-q3 --check
 ```
+
+Read the [season note](https://lab.agentsmyth.com/notes/lab-3-earnings-season-scorecard), [methodology](https://lab.agentsmyth.com/methodology/rubric-v1-season-scorecard) and [dataset guide](data/earnings-season-2026-q3/README.md) for the results and their denominators.
+
+For November’s interim scorecard, use the [v0.1.0 edition](https://github.com/agentsmyth-lab/agentsmyth-lab-kit/tree/v0.1.0). That edition contains the original public comparison files and their 29 checks.
 
 ## What it does
 
@@ -63,32 +67,20 @@ verdicts; it does not claim that the live platform passed these tests.
 
 ## The interim scorecard
 
-[`data/earnings-interim-2026-11-13/`](data/earnings-interim-2026-11-13/) holds the season records behind the Lab's interim earnings scorecard: 607 eligible releases, each with its timing, outcome and frozen scores, plus the 1,544 candidate releases screened for eligibility.
+The [interim dataset and instructions](https://github.com/agentsmyth-lab/agentsmyth-lab-kit/tree/v0.1.0/data/earnings-interim-2026-11-13) are archived at v0.1.0. Its 607 release records contain the recalculated November comparison scores. The full-season edition uses the same three score fields.
 
-The scores were recalculated from saved pre-release judgments under the season reference policy, without using later returns. The Kit grades those frozen scores; it does not regenerate them. The generation formulas, weights and individual judgments remain private.
-
-[`labkit/season.py`](labkit/season.py) computes the pregame scorecard's headline, paired comparison, accuracy against coverage, reaction-size and period splits, ranking measures, day-resampled confidence intervals, universe and missing-forecast counts, and outcomes within the frozen reasoning categories. These are the 29 figure groups checked below. The postgame forward calls, business-quality grades, forecast quotations and financial figures in the narrative examples are outside this dataset.
+To reproduce the November tables separately:
 
 ```
-python -m labkit season data/earnings-interim-2026-11-13 --check
+git clone --depth 1 --branch v0.1.0 https://github.com/agentsmyth-lab/agentsmyth-lab-kit.git ../lab-kit-interim
+python -m labkit season ../lab-kit-interim/data/earnings-interim-2026-11-13 --check
 ```
-
-prints the headline and checks each figure against the dataset's `figures.json`; `--out figures.json` writes them. The dataset's [README](data/earnings-interim-2026-11-13/README.md) lists every public field and what remains private.
-
-Coverage uses **all eligible releases**, including missing forecasts and unresolved outcomes.
-Average precision groups equal scores at one threshold, so changing the order of tied records
-cannot change the result. Neither calculation treats the 0–100 assessment score as a probability.
 
 ## Using your own records
 
 Put an `events.json` and a `forecasts/` folder in a directory and point the Kit at it. The formats are in [`docs/record-format.md`](docs/record-format.md). Every timestamp needs a UTC offset, every score is an integer from 0 to 100, and a settled outcome carries its prices or its return (when both are given, they must agree).
 
 The Kit grades the record you give it. It does not fetch prices, generate forecasts, or check that a timestamp is genuine; those belong to whoever keeps the record.
-
-## What is not in 0.1
-
-- The general `run` report does not yet compute benchmark-relative returns, the company-scaled small-move band, ranking measures or score bands. The `season` command computes the ones the interim scorecard uses, for its dataset.
-- Grading the business half of a forecast (revenue, earnings per share, guidance) is not included.
 
 ## Versions
 

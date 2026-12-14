@@ -24,7 +24,7 @@ from pathlib import Path
 from labkit.records import RecordError, load_events, load_forecasts
 from labkit.report import to_json, to_markdown
 from labkit.scorecard import build_scorecard
-from labkit import engineering, season
+from labkit import engineering, finale, season
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -93,8 +93,33 @@ def run_engineering(args: argparse.Namespace) -> int:
     return 0 if all(r["verdict"] == "pass" for r in results.values()) else 1
 
 
+def run_finale(args: argparse.Namespace) -> int:
+    result = finale.figures(args.dataset)
+    if "earnings_season" in result:
+        print(f"{result['earnings_season']} earnings season")
+    print(f"{result['status'].upper()} through {result['through']}: {result['eligible']} eligible releases")
+    for system, counts in result['calls'].items():
+        print(f"{system}: {counts['right']}/{counts['graded']} right, {counts['neutral']} neutral, {counts['missing']} missing")
+    if args.check and result != json.loads((args.dataset / "figures.json").read_text()):
+        print("error: season figures differ from expected figures", file=sys.stderr)
+        return 1
+    if args.out:
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        args.out.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
+    if args.check:
+        print("All finale tables match.")
+    return 0
+
+
 def run_season(args: argparse.Namespace) -> int:
     try:
+        if args.dataset.name == "earnings-season-2026" and not args.dataset.exists():
+            # The first review edition used the year alone in its command.
+            quarter_dataset = args.dataset.with_name("earnings-season-2026-q3")
+            if (quarter_dataset / "manifest.json").is_file():
+                args.dataset = quarter_dataset
+        if (args.dataset / "manifest.json").is_file():
+            return run_finale(args)
         events, universe = season.load(args.dataset)
         figures = season.figures(events, universe)
     except (OSError, KeyError, ValueError) as exc:

@@ -1,0 +1,310 @@
+{
+  "agent": {
+    "bands": {
+      "35-45": {
+        "down": 75,
+        "flat": 0,
+        "median": -0.38,
+        "sum": -57.694314,
+        "up": 64
+      },
+      "46-54": {
+        "down": 183,
+        "flat": 0,
+        "median": 0.48,
+        "sum": 124.389534,
+        "up": 210
+      },
+      "55-65": {
+        "down": 39,
+        "flat": 0,
+        "median": 0.66,
+        "sum": -47.446186,
+        "up": 49
+      },
+      "<35": {
+        "down": 5,
+        "flat": 0,
+        "median": -2.63,
+        "sum": -11.2952,
+        "up": 3
+      },
+      ">65": {
+        "down": 0,
+        "flat": 0,
+        "median": 0.72,
+        "sum": 0.7194,
+        "up": 1
+      }
+    },
+    "centered_sums": {
+      "pearson": [
+        21286.352941176472,
+        33851.57487035858,
+        -243.9707768770716
+      ],
+      "spearman": [
+        20335071.0,
+        20738129.0,
+        371392.0
+      ]
+    },
+    "large_moves": {
+      "graded": 86,
+      "right": 44
+    },
+    "ranking_totals": {
+      "concordant_twice": 104292,
+      "negative_precision_sum": 153.25217658070153,
+      "positive_precision_sum": 178.15735536524764
+    },
+    "thresholds": [
+      {
+        "called_settled": 559,
+        "graded": 559,
+        "right": 291,
+        "width": 0
+      },
+      {
+        "called_settled": 507,
+        "graded": 507,
+        "right": 261,
+        "width": 2
+      },
+      {
+        "called_settled": 236,
+        "graded": 236,
+        "right": 130,
+        "width": 5
+      },
+      {
+        "called_settled": 137,
+        "graded": 137,
+        "right": 71,
+        "width": 7.5
+      },
+      {
+        "called_settled": 69,
+        "graded": 69,
+        "right": 38,
+        "width": 10
+      },
+      {
+        "called_settled": 12,
+        "graded": 12,
+        "right": 8,
+        "width": 15
+      },
+      {
+        "called_settled": 5,
+        "graded": 5,
+        "right": 4,
+        "width": 20
+      }
+    ]
+  },
+  "assessment": {
+    "bands": {
+      "35-45": {
+        "down": 102,
+        "flat": 0,
+        "median": 0.28,
+        "sum": 20.988883,
+        "up": 115
+      },
+      "46-54": {
+        "down": 68,
+        "flat": 0,
+        "median": 0.07,
+        "sum": -14.920555,
+        "up": 69
+      },
+      "55-65": {
+        "down": 44,
+        "flat": 0,
+        "median": 0.58,
+        "sum": 36.952716,
+        "up": 54
+      },
+      "<35": {
+        "down": 66,
+        "flat": 0,
+        "median": -0.33,
+        "sum": -2.95213,
+        "up": 57
+      },
+      ">65": {
+        "down": 22,
+        "flat": 0,
+        "median": 0.75,
+        "sum": -31.39568,
+        "up": 32
+      }
+    },
+    "centered_sums": {
+      "pearson": [
+        121733.55484896661,
+        33851.57487035858,
+        -558.2682398200196
+      ],
+      "spearman": [
+        20403273.0,
+        20738129.0,
+        367748.75
+      ]
+    },
+    "ranking_totals": {
+      "concordant_twice": 104526,
+      "negative_precision_sum": 152.78018408117828,
+      "positive_precision_sum": 178.98008143241464
+    },
+    "thresholds": [
+      {
+        "called_settled": 592,
+        "graded": 592,
+        "right": 310,
+        "width": 0
+      },
+      {
+        "called_settled": 559,
+        "graded": 559,
+        "right": 291,
+        "width": 2
+      },
+      {
+        "called_settled": 492,
+        "graded": 492,
+        "right": 254,
+        "width": 5
+      },
+      {
+        "called_settled": 299,
+        "graded": 299,
+        "right": 157,
+        "width": 7.5
+      },
+      {
+        "called_settled": 263,
+        "graded": 263,
+        "right": 140,
+        "width": 10
+      },
+      {
+        "called_settled": 182,
+        "graded": 182,
+        "right": 101,
+        "width": 15
+      },
+      {
+        "called_settled": 107,
+        "graded": 107,
+        "right": 59,
+        "width": 20
+      }
+    ]
+  },
+  "baseline": {
+    "bands": {
+      "35-45": {
+        "down": 83,
+        "flat": 0,
+        "median": -0.3,
+        "sum": -89.454659,
+        "up": 70
+      },
+      "46-54": {
+        "down": 49,
+        "flat": 0,
+        "median": 0.2,
+        "sum": -60.819442,
+        "up": 53
+      },
+      "55-65": {
+        "down": 52,
+        "flat": 0,
+        "median": 0.62,
+        "sum": 2.763963,
+        "up": 64
+      },
+      "<35": {
+        "down": 94,
+        "flat": 0,
+        "median": 0.41,
+        "sum": 42.276809,
+        "up": 107
+      },
+      ">65": {
+        "down": 32,
+        "flat": 0,
+        "median": 1.07,
+        "sum": 84.317183,
+        "up": 39
+      }
+    },
+    "centered_sums": {
+      "pearson": [
+        141545.7107309487,
+        34769.11302209069,
+        1731.7664591535645
+      ],
+      "spearman": [
+        22087730.0,
+        22153921.0,
+        831540.75
+      ]
+    },
+    "large_moves": {
+      "graded": 201,
+      "right": 112
+    },
+    "ranking_totals": {
+      "concordant_twice": 105793,
+      "negative_precision_sum": 150.03300701763595,
+      "positive_precision_sum": 177.29856423450863
+    },
+    "thresholds": [
+      {
+        "called_settled": 602,
+        "graded": 602,
+        "right": 313,
+        "width": 0
+      },
+      {
+        "called_settled": 587,
+        "graded": 587,
+        "right": 305,
+        "width": 2
+      },
+      {
+        "called_settled": 541,
+        "graded": 541,
+        "right": 280,
+        "width": 5
+      },
+      {
+        "called_settled": 458,
+        "graded": 458,
+        "right": 233,
+        "width": 7.5
+      },
+      {
+        "called_settled": 412,
+        "graded": 412,
+        "right": 211,
+        "width": 10
+      },
+      {
+        "called_settled": 288,
+        "graded": 288,
+        "right": 145,
+        "width": 15
+      },
+      {
+        "called_settled": 169,
+        "graded": 169,
+        "right": 78,
+        "width": 20
+      }
+    ]
+  }
+}

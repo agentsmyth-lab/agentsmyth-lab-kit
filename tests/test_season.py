@@ -11,6 +11,7 @@ from labkit import season
 DATASET = Path(__file__).resolve().parent.parent / "data" / "earnings-interim-2026-11-13"
 
 
+@unittest.skipUnless((DATASET / "events.jsonl").is_file(), "interim fixture belongs to the v0.1.0 archive")
 class SeasonFiguresTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
